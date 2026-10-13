@@ -205,6 +205,7 @@ export const dict = {
     contratado: "¡Contratado!",
     rechazado: "Rechazado",
     retirado: "Me retiré",
+    caducado: "Caducada",
   },
   en: {
     tagline: "Your job applications, sorted",
@@ -408,6 +409,7 @@ export const dict = {
     contratado: "Hired!",
     rechazado: "Rejected",
     retirado: "I withdrew",
+    caducado: "Expired",
   },
 };
 
@@ -424,6 +426,8 @@ export const STATUSES = [
   "contratado",
   "rechazado",
   "retirado",
+  // Ni si ni no: contactaste y nunca contestaron. Se acaba ahi.
+  "caducado",
 ] as const;
 
 export const WORK_MODES = ["presencial", "hibrido", "remoto", "no_especifica"] as const;

@@ -101,7 +101,8 @@ grant execute on function public.delete_account() to authenticated;
 alter table public.applications
   add constraint applications_status_ok
     check (status in ('aplicado', 'cribado', 'entrevista_1', 'entrevista_2', 'entrevista_3',
-                      'oferta', 'contratado', 'rechazado', 'retirado')),
+                      'oferta', 'contratado', 'rechazado', 'retirado',
+                      'caducado')),
   add constraint applications_work_mode_ok
     check (work_mode is null or work_mode in ('presencial', 'hibrido', 'remoto', 'no_especifica')),
   add constraint applications_limites_ok

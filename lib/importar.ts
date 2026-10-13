@@ -98,6 +98,8 @@ const STATUS_WORDS: [string, string][] = [
   ["rechaz", "rechazado"],
   ["reject", "rechazado"],
   ["descart", "rechazado"],
+  ["caduc", "caducado"],
+  ["expir", "caducado"],
   ["retir", "retirado"],
   ["withdraw", "retirado"],
   ["contratad", "contratado"],

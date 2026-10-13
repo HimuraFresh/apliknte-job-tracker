@@ -62,14 +62,15 @@ const STATUS_TONE: Record<string, string> = {
   contratado: "bg-ok text-on-solid",
   rechazado: "bg-bad/15 text-bad",
   retirado: "bg-muted/15 text-muted",
+  caducado: "bg-muted/10 text-muted",
 };
 
 const tone = (status: string) => STATUS_TONE[status] ?? "bg-muted/15 text-muted";
 
-const CLOSED = ["contratado", "rechazado", "retirado"];
+const CLOSED = ["contratado", "rechazado", "retirado", "caducado"];
 const INTERVIEWING = ["cribado", "entrevista_1", "entrevista_2", "entrevista_3"];
 // No se mezclan con las vivas: se miran aparte, con el boton "Rechazadas".
-const DISMISSED = ["rechazado", "retirado"];
+const DISMISSED = ["rechazado", "retirado", "caducado"];
 
 // Sin fecha de seguimiento no avisamos: asi se apaga el aviso ("no hace falta contactar").
 const isDue = (r: Application) =>
