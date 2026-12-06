@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Escena from "@/components/Escena";
 import Logo from "@/components/Logo";
 
 
@@ -84,40 +85,7 @@ export default function Inicio() {
           className="crece mt-12 overflow-hidden rounded-2xl border border-border bg-surface shadow-xl sm:mt-16"
           style={{ animationDelay: "980ms" }}
         >
-          <Image
-            src="/app-escritorio.webp"
-            alt="La pantalla de Apliknte con las candidaturas, sus estados y el aviso de seguimiento"
-            width={1120}
-            height={1020}
-            priority
-            className="solo-claro hidden w-full sm:block"
-          />
-          <Image
-            src="/app-escritorio-oscuro.webp"
-            alt=""
-            aria-hidden
-            width={1120}
-            height={1020}
-            priority
-            className="solo-oscuro hidden w-full sm:block"
-          />
-          <Image
-            src="/app-movil.webp"
-            alt="Apliknte en el móvil, con la lista de candidaturas"
-            width={540}
-            height={1020}
-            priority
-            className="solo-claro w-full sm:hidden"
-          />
-          <Image
-            src="/app-movil-oscuro.webp"
-            alt=""
-            aria-hidden
-            width={540}
-            height={1020}
-            priority
-            className="solo-oscuro w-full sm:hidden"
-          />
+          <Escena />
         </div>
       </section>
 

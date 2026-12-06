@@ -120,3 +120,40 @@ body {
 .crece {
   animation: crece 1s cubic-bezier(0.2, 0.7, 0.3, 1) backwards;
 }
+
+/* La escena de la portada: las fichas moviendose solas, en bucle de 9 segundos.
+   Un solo reloj para todo, asi los cuatro movimientos van siempre a compas. */
+@keyframes escena-antes {
+  0%, 48% { opacity: 1; }
+  52%, 88% { opacity: 0; }
+  92%, 100% { opacity: 1; }
+}
+@keyframes escena-despues {
+  0%, 48% { opacity: 0; }
+  52%, 88% { opacity: 1; }
+  92%, 100% { opacity: 0; }
+}
+@keyframes escena-ambar {
+  0%, 58% { border-color: var(--border); }
+  63%, 88% { border-color: var(--warn); }
+  92%, 100% { border-color: var(--border); }
+}
+@keyframes escena-aviso {
+  0%, 58% { opacity: 0; }
+  64%, 88% { opacity: 1; }
+  92%, 100% { opacity: 0; }
+}
+@keyframes escena-cursor {
+  0%, 22% { left: 14%; top: 86%; opacity: 0; transform: scale(1); }
+  30% { left: 46%; top: 70%; opacity: 1; transform: scale(1); }
+  44%, 47% { left: 82%; top: 46%; opacity: 1; transform: scale(1); }
+  50% { left: 82%; top: 46%; transform: scale(0.75); }
+  54% { left: 82%; top: 46%; transform: scale(1); }
+  70% { left: 82%; top: 46%; opacity: 1; }
+  80%, 100% { left: 82%; top: 46%; opacity: 0; }
+}
+.escena-antes { animation: escena-antes 9s steps(1, end) infinite; }
+.escena-despues { animation: escena-despues 9s steps(1, end) infinite; }
+.escena-ambar { border-color: var(--border); animation: escena-ambar 9s ease-in-out infinite; }
+.escena-aviso { animation: escena-aviso 9s ease-in-out infinite; }
+.escena-cursor { opacity: 0; animation: escena-cursor 9s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
